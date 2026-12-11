@@ -24,9 +24,9 @@ I turn messy real-world data into clear answers for business and public-sector d
 | Area | Repository |
 |---|---|
 | Statistics: hypothesis testing, regression, simulation | [Python statistical analysis collection](https://github.com/FOFOLN6/python-statistical-analysis-collection): health survey, "hot hand" simulation, smoking and birth weight, professor evaluations |
-| Data cleaning & transformation | [Python data processing projects](https://github.com/FOFOLN6/BAN130-Python-Data-Processing-Portfolio) · [Team project: SAS datasets with pandas](https://github.com/FOFOLN6/group2) |
-| SAS data cleaning | [SAS data analytics](https://github.com/FOFOLN6/sas-data-analytics): patient data quality audit, derived variables |
-| SQL & databases | [Customer & billing analysis with SQL](https://github.com/FOFOLN6/Customer_Database_Access): billing reconciliation, receivables aging (Access, Excel, Power BI) |
+| Data cleaning & transformation | [Python data processing projects](https://github.com/FOFOLN6/BAN130-Python-Data-Processing-Portfolio) · [Team project: SAS datasets with pandas](https://github.com/FOFOLN6/python-data-processing-team-project) |
+| SAS data cleaning | [SAS data cleaning & feature engineering](https://github.com/FOFOLN6/sas-data-cleaning-and-feature-engineering): patient data quality audit, derived variables |
+| SQL & databases | [Customer & billing analysis with SQL](https://github.com/FOFOLN6/customer-billing-sql-analysis): billing reconciliation, receivables aging (Access, Excel, Power BI) |
 
 ## 🛠 Skills
 
