@@ -23,16 +23,20 @@ I turn messy real-world data into clear answers for business and public-sector d
 
 | Area | Repository |
 |---|---|
-| Statistical analysis & visualization | [Python statistical analysis: CDC health survey, Kobe "hot hand" simulation](https://github.com/FOFOLN6/python-statistical-analysis-collection) |
-| Data cleaning & transformation | [Python data processing projects](https://github.com/FOFOLN6/BAN130-Python-Data-Processing-Portfolio) |
-| SAS programming | [SAS data analytics](https://github.com/FOFOLN6/sas-data-analytics) |
-| Databases & SQL | [Customer database in MS Access](https://github.com/FOFOLN6/Customer_Database_Access) |
+| Statistics: hypothesis testing, regression, simulation | [Python statistical analysis collection](https://github.com/FOFOLN6/python-statistical-analysis-collection): health survey, "hot hand" simulation, smoking and birth weight, professor evaluations |
+| Data cleaning & transformation | [Python data processing projects](https://github.com/FOFOLN6/BAN130-Python-Data-Processing-Portfolio) · [Team project: SAS datasets with pandas](https://github.com/FOFOLN6/group2) |
+| SAS data cleaning | [SAS data analytics](https://github.com/FOFOLN6/sas-data-analytics): patient data quality audit, derived variables |
+| SQL & databases | [Customer & billing analysis with SQL](https://github.com/FOFOLN6/Customer_Database_Access): billing reconciliation, receivables aging (Access, Excel, Power BI) |
 
 ## 🛠 Skills
 
-**Languages & tools:** Python (pandas, NumPy, scikit-learn, Matplotlib, seaborn) · SQL · SAS · Excel · Microsoft Access · Jupyter
-**Methods:** data cleaning · exploratory analysis · statistics · regression · classification · clustering · time-series analysis
+**Languages & tools:** Python (pandas, NumPy, scikit-learn, statsmodels, Matplotlib, seaborn) · SQL · SAS · Excel · Power BI · Microsoft Access · Jupyter
+**Methods:** data cleaning · data quality audits · exploratory analysis · hypothesis testing · regression · classification · clustering · time-series analysis · Monte Carlo simulation
 **Domain:** accounting · financial statement analysis · personal tax (EFILE) · real estate and mortgage market
+
+## 🌐 Other
+
+- [fangfanglin.com](https://fangfanglin.com): bilingual website for my lactation consulting practice, built with HTML, CSS and JavaScript ([code](https://github.com/FOFOLN6/fangfanglin-website))
 
 ## 📫 Contact
 
