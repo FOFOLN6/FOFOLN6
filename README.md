@@ -1,4 +1,4 @@
-# Hi, I'm Liora Lin 👋
+# Hi, I'm Liora 👋
 
 **Business and data analyst** in Markham, Ontario (Greater Toronto Area), with a background in accounting, tax and finance.
 
