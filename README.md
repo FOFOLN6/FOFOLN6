@@ -23,7 +23,7 @@ I turn messy real-world data into clear answers for business and public-sector d
 
 | Area | Repository |
 |---|---|
-| Statistical analysis & visualization | [Python data analysis projects](https://github.com/FOFOLN6/BAN110-Data-Analysis-Portfolio) |
+| Statistical analysis & visualization | [Python statistical analysis: CDC health survey, Kobe "hot hand" simulation](https://github.com/FOFOLN6/python-statistical-analysis-collection) |
 | Data cleaning & transformation | [Python data processing projects](https://github.com/FOFOLN6/BAN130-Python-Data-Processing-Portfolio) |
 | SAS programming | [SAS data analytics](https://github.com/FOFOLN6/sas-data-analytics) |
 | Databases & SQL | [Customer database in MS Access](https://github.com/FOFOLN6/Customer_Database_Access) |
