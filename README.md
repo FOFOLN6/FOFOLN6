@@ -23,6 +23,11 @@ Which customers bring in the money, and who is drifting away? I segmented 3,368 
 **Result:** 14% of customers drive 59% of revenue, and 93% of them ordered again, compared with 38% of the lowest segment.
 `Python` `pandas` `RFM analysis` `K-Means` `data cleaning`
 
+### [Fairness Audit of the COMPAS Risk Score](https://github.com/FOFOLN6/compas-fairness-audit)
+Is a risk score fair if it's accurate? I audited the COMPAS score used by US courts on 6,172 real defendants, built a race-blind model to compare, and tested whether a threshold change could close the gap.
+**Result:** Black defendants who weren't rearrested were labelled higher risk 42% of the time, versus 22% for White defendants. A seven-input model matched COMPAS's accuracy but showed the same gap through a proxy (prior arrests), and no shared threshold fixed it.
+`Python` `fairness audit` `logistic regression` `calibration` `confidence intervals`
+
 ### [GTA Condo vs. Townhouse Price Gap](https://github.com/FOFOLN6/gta-condo-townhouse-price-gap)
 How do mortgage rates move the price premium for a townhouse over a condo? Ten years of CREA home prices joined with Bank of Canada mortgage rates.
 **Result:** the gap tripled from $45.7K in 2019 to $148.3K in 2025, raising the extra monthly mortgage cost from about $224 to $826.
@@ -47,7 +52,7 @@ Can weekly ICU demand be predicted so hospitals can plan beds and staff? 143 wee
 ## 🛠 Skills
 
 **Languages and tools:** Python (pandas, NumPy, scikit-learn, statsmodels, Matplotlib, seaborn) · SQL · SAS · Excel · Power BI · Microsoft Access · Jupyter · Git
-**Methods:** data cleaning and quality audits · exploratory analysis · hypothesis testing · regression · classification · clustering · time series · Markov chains · Monte Carlo simulation · cross-validation
+**Methods:** data cleaning and quality audits · fairness audits · exploratory analysis · hypothesis testing · regression · classification · clustering · time series · Markov chains · Monte Carlo simulation · cross-validation
 **Business knowledge:** accounting · financial statement analysis · personal tax · real estate and mortgage markets · customer retention
 
 ## 🌐 Beyond data
